@@ -1,0 +1,25 @@
+
+<mujoco model="irb120_skeleton">
+  <compiler angle="radian"/>
+  <option gravity="0 0 -9.81" integrator="implicitfast"/>
+  <visual><global offwidth="1280" offheight="960"/><headlight ambient="0.45 0.45 0.45"/></visual>
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="0.75 0.85 0.95" rgb2="0.2 0.25 0.3" width="256" height="256"/>
+    <texture name="grid" type="2d" builtin="checker" rgb1="0.82 0.82 0.82" rgb2="0.7 0.7 0.7" width="256" height="256"/>
+    <material name="grid" texture="grid" texrepeat="6 6" reflectance="0.1"/>
+  </asset>
+  <worldbody>
+    <light pos="0.5 0.5 2" dir="-0.3 -0.3 -1"/>
+    <geom name="floor" type="plane" size="1 1 0.05" material="grid" contype="0" conaffinity="0"/>
+    <geom type="cylinder" pos="0 0 0.02" size="0.08 0.02" rgba="0.2 0.2 0.2 1" contype="0" conaffinity="0"/>
+    
+    <geom name="pick_mark" type="cylinder" pos="0.400000 0.100000 0.181500" size="0.035 0.0005" rgba="1 0 1 0.8" contype="0" conaffinity="0"/>
+    <geom name="place_mark" type="cylinder" pos="0.000000 0.350000 0.181500" size="0.035 0.0005" rgba="0 0.8 1 0.8" contype="0" conaffinity="0"/>
+    <geom name="obstacle" type="sphere" pos="0.234568 0.300429 0.280000" size="0.05" rgba="1 0 0 0.5" contype="0" conaffinity="0"/>
+    <body name="payload" mocap="true" pos="0.400000 0.100000 0.182000">
+      <geom type="box" size="0.0175 0.0175 0.0175" rgba="0.95 0.6 0.1 1" contype="0" conaffinity="0"/>
+    </body>
+    <body name="link1" ><joint name="joint1" type="hinge" axis="0 0 1" limited="true" range="-2.8797 2.8797" damping="1" armature="0.05"/><geom type="sphere" size="0.02" rgba="0.15 0.15 0.15 1" contype="0" conaffinity="0"/><geom type="capsule" fromto="0.000000 0.000000 0.000000 0.000000 0.000000 0.290000" size="0.012" rgba="0.95 0.55 0.1 1" contype="0" conaffinity="0"/><body name="link2" pos="0.000000 0.000000 0.290000" quat="0.707107 -0.707107 -0.000000 0.000000"><joint name="joint2" type="hinge" axis="0 0 1" limited="true" range="-1.9198 1.9198" damping="1" armature="0.05"/><geom type="sphere" size="0.02" rgba="0.15 0.15 0.15 1" contype="0" conaffinity="0"/><geom type="capsule" fromto="0.000000 0.000000 0.000000 0.000000 -0.270000 0.000000" size="0.012" rgba="0.55 0.6 0.65 1" contype="0" conaffinity="0"/><body name="link3" pos="0.000000 -0.270000 0.000000" quat="0.707107 0.000000 -0.000000 -0.707107"><joint name="joint3" type="hinge" axis="0 0 1" limited="true" range="-1.9198 1.2217" damping="1" armature="0.05"/><geom type="sphere" size="0.02" rgba="0.15 0.15 0.15 1" contype="0" conaffinity="0"/><geom type="capsule" fromto="0.000000 0.000000 0.000000 0.070000 0.000000 0.000000" size="0.012" rgba="0.95 0.55 0.1 1" contype="0" conaffinity="0"/><body name="link4" pos="0.070000 0.000000 0.000000" quat="0.707107 -0.707107 -0.000000 0.000000"><joint name="joint4" type="hinge" axis="0 0 1" limited="true" range="-2.7925 2.7925" damping="1" armature="0.05"/><geom type="sphere" size="0.02" rgba="0.15 0.15 0.15 1" contype="0" conaffinity="0"/><geom type="capsule" fromto="0.000000 0.000000 0.000000 0.000000 0.000000 0.302000" size="0.012" rgba="0.55 0.6 0.65 1" contype="0" conaffinity="0"/><body name="link5" pos="0.000000 0.000000 0.302000" quat="0.707107 0.707107 0.000000 0.000000"><joint name="joint5" type="hinge" axis="0 0 1" limited="true" range="-2.0943 2.0943" damping="1" armature="0.05"/><geom type="sphere" size="0.02" rgba="0.15 0.15 0.15 1" contype="0" conaffinity="0"/><body name="link6" pos="0.000000 0.000000 0.000000" quat="0.707107 -0.707107 -0.000000 0.000000"><joint name="joint6" type="hinge" axis="0 0 1" limited="true" range="-6.9813 6.9813" damping="1" armature="0.05"/><geom type="sphere" size="0.02" rgba="0.15 0.15 0.15 1" contype="0" conaffinity="0"/><geom type="capsule" fromto="0.000000 0.000000 0.000000 0.000000 0.000000 0.072000" size="0.012" rgba="0.55 0.6 0.65 1" contype="0" conaffinity="0"/><site name="tool0" pos="-0.000000 0.000000 0.072000" quat="0.000000 0.000000 0.000000 1.000000" size="0.01" rgba="0 1 0 1"/></body></body></body></body></body></body>
+  </worldbody>
+  
+</mujoco>
